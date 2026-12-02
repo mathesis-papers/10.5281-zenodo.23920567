@@ -36,15 +36,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23920567/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23920567/koljancic-oblak-2026-question-5-11-even-loop-path/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23920567/koljancic-oblak-2026-question-5-11-even-loop-path/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/koljancic-oblak-2026-question-5-11-even-loop-path/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/koljancic-oblak-2026-question-5-11-even-loop-path/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23920567/koljancic-oblak-2026-question-5-11-even-loop-path/slides/) ([sources](books/koljancic-oblak-2026-question-5-11-even-loop-path/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23920567/koljancic-oblak-2026-question-5-11-even-loop-path/films/) ([sources](books/koljancic-oblak-2026-question-5-11-even-loop-path/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/koljancic-oblak-2026-question-5-11-even-loop-path/slides/) ([sources](books/koljancic-oblak-2026-question-5-11-even-loop-path/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/koljancic-oblak-2026-question-5-11-even-loop-path/films/) ([sources](books/koljancic-oblak-2026-question-5-11-even-loop-path/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23920567/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23920567-koljancic-oblak-question-5-11-arxiv-2604-21552v1-section-5-nssp-witnesses/mathesis-materials.json).
 
 ## Book and formalization
 
